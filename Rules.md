@@ -1,7 +1,5 @@
 # Laser Tag Season One Rules
 
-> Updated as of December 7th
-
 ## How does the League work?
 
 The Laser Tag League has two parts. The Teams established will initially face-off in matches on the two different playable maps. After a two month time period the top four teams with the most wins will advance into a double knockout elimination tournament. The winner of the tournament will be top laser tag team of the first season!
