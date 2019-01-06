@@ -26,7 +26,7 @@ A team will only be able to play a match against another team once for each play
 
 All matches are required to be 4v4. 
 
-**Shorthanded teams will not be allowed.** Teams must adhere to the team set-up assigned to that round (4v4, 3v3, or 2v2) Teams that don't meet the minimum amount of players will be forced to either reschedule or forfeit.
+Shorthanded teams will not be allowed. Teams that don't meet the minimum amount of players will be forced to either reschedule or forfeit.
 
 1. Rescheduling: Both teams and an Official must agree to a rescheduled match. All rescheduled matches must be played within two days of the originally scheduled match. In order to request a rescheduled match it must be requested at least two days (48 hours) before the original match time. No Exceptions.
 
